@@ -1,7 +1,7 @@
 # Publications and conference presentations/posters
 In this folder you can find the links and/or files of publications, presentations, and posters that feature the model.
 
-**PUBLICATIONS**
+**PRE PRINTS**
 - Li F., Snyder N. P., Bahr J., **Cortese L.**, Dahl T., Dulin I., Kong T., Lueders-Dumont J., Tritinger A., & Zhai R. Riverine Nitrate Sources, Nitrate Cycling, and the Role of a Human-managed Reservoir: A Stable Isotope Study in the Apalachicola-Chattahoochee-Flint (ACF) Watershed. ESS Open Archive. 17 September 2026. https://doi.org/10.22541/essoar.15009009/v1.
 - **Cortese L.**, Behn, M., Edgington, A., Crisanti, S., Dahl, T., Sheehan, C., Tarpley, D., Tritinger, A. & Snyder, N. Morphodynamic modelling of sedimentation rates in a large riverine reservoir. ESS Open Archive. 03 November 2026. https://doi.org/10.22541/essoar.15011608/v1
 
