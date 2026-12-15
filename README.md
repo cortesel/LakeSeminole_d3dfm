@@ -9,5 +9,6 @@ In particular, you can find:
 - **post_processing**: folder with Python script to generate animations.
 - **publications_conferences**: folder with the references and files of peer-reviewed (or pre-print) publications, conferences presentation and posters that feature the model.
 - **streamlines**: folder with a Python script to generate streamlines from Delft3D-FM output.
+- **hydropeaking_figures**: folder with the Python scripts to generates the figures included in the Geophysical Research Letter submission.
 
-As of today (14 October, 2026), the project is still on going. As long as I am part of the project, I will constantly upload new material and scripts, as I constantly try to improve the model and use it to understand how sedimentation in Lake Seminole evolves and what are the effect of water management.
+As of today (15 December, 2026), the project is still on going. As long as I am part of the project, I will constantly upload new material and scripts, as I constantly try to improve the model and use it to understand how sedimentation in Lake Seminole evolves and what are the effect of water management.
